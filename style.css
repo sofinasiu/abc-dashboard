@@ -1,0 +1,190 @@
+/* GLOBAL AESTHETIC */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #FCEEF5; /* pastel pink */
+  color: #2E2E2E; /* charcoal */
+}
+
+/* NAVIGATION */
+nav {
+  background: #2E2E2E;
+  padding: 14px 24px;
+  display: flex;
+  gap: 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+nav a {
+  color: #E0E0E0;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+nav a.active,
+nav a:hover {
+  color: white;
+}
+
+/* HEADINGS */
+h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #2E2E2E;
+}
+
+h2 {
+  font-size: 26px;
+  margin-top: 20px;
+}
+
+h3 {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* INPUT AREA */
+.input-area {
+  margin: 20px 0;
+  display: flex;
+  gap: 12px;
+}
+
+input, button {
+  padding: 12px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #D8D8D8;
+}
+
+input:focus {
+  outline: 2px solid #8BAF9F; /* sage */
+}
+
+/* ADD BUTTON */
+#addBtn {
+  background: #8BAF9F; /* sage */
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#addBtn:hover {
+  background: #7AA18F;
+}
+
+/* CLEAR ALL BUTTON */
+.clear-all {
+  margin-bottom: 20px;
+  padding: 12px 18px;
+  background: #E57373; /* soft red */
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.clear-all:hover {
+  background: #D16464;
+}
+
+/* DASHBOARD LAYOUT (FULL SCREEN) */
+.dashboard-layout {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+/* TABLE CONTAINER (LEFT SIDE) */
+.table-container {
+  flex: 0 0 450px; /* fixed readable width */
+}
+
+/* CHART CONTAINER (RIGHT SIDE) */
+.chart-container {
+  flex: 1;
+  min-width: 300px;
+}
+
+/* TABLE STYLING */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #F0F0F0;
+}
+
+th {
+  background: #8BAF9F; /* sage */
+  color: white;
+  text-align: left;
+  font-size: 16px;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  margin-left: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+/* PROFILE PAGE FULL-SCREEN LAYOUT */
+.profile-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+/* PROFILE PARAGRAPH */
+p {
+  line-height: 1.7;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+/* RESPONSIVE BEHAVIOR — SPLIT SCREEN */
+@media (max-width: 1100px) {
+
+  /* Dashboard stacks vertically */
+  .dashboard-layout {
+    flex-direction: column;
+  }
+
+  .table-container {
+    flex: none;
+    width: 100%;
+  }
+
+  .chart-container {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  /* Profile page avoids horizontal scroll */
+  .profile-content {
+    max-width: 100%;
+    padding: 0 20px;
+    overflow-wrap: break-word;
+  }
+}
